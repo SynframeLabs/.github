@@ -1,6 +1,6 @@
 # synframe
 
-Shared contribution guidelines and templates for the "synframe" GitHub organization.
+Shared contribution guidelines for the "synframe" GitHub organization.
 
 - [Organization profile](profile/README.md)
 - [Contribution guidelines](CONTRIBUTING.md)
